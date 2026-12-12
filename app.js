@@ -1,1 +1,1 @@
-"ระบบร้านค้าออนไลน์ Pro"; 
+const version = "2.1-beta"; 
